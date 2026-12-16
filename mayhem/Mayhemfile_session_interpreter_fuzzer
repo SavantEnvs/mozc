@@ -1,0 +1,11 @@
+project: savantenvs/mozc
+target: session_interpreter_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/session_interpreter_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/session_interpreter_fuzzer
+    libfuzzer: true
+    timeout: 10

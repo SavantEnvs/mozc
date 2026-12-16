@@ -1,0 +1,7 @@
+!Microsoft IME Dictionary Tool
+!Version:
+!Format:WORDLIST
+!User Dictionary Name: test
+
+あいう	愛宇	名詞
+かな	仮名	人名

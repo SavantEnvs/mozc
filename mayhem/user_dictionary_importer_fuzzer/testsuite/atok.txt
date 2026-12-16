@@ -1,0 +1,3 @@
+!!ATOK_TANGO_TEXT_HEADER_1
+あいう	愛宇	名詞*
+かな	仮名	固有人他

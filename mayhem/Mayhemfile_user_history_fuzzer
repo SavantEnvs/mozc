@@ -1,0 +1,11 @@
+project: savantenvs/mozc
+target: user_history_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/user_history_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/user_history_fuzzer
+    libfuzzer: true
+    timeout: 10

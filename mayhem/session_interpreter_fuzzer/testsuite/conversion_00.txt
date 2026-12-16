@@ -1,0 +1,5 @@
+SET_CONFIG	preedit_method	ROMAN
+SWITCH_COMPOSITION_MODE	HIRAGANA
+SET_CONFIG	session_keymap	MSIME
+SET_CONFIG	use_cascading_window	false
+SEND_KEY	ON

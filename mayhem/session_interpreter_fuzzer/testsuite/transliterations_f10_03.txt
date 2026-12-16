@@ -1,0 +1,8 @@
+SET_CONFIG	session_keymap	MSIME
+SET_CONFIG	use_cascading_window	false
+SEND_KEYS	Mozc
+SEND_KEY	F10
+SEND_KEY	F10
+SEND_KEY	F10
+SEND_KEY	F10
+SEND_KEY	F10

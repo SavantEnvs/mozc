@@ -1,0 +1,2 @@
+SET_CONFIG	session_keymap	MSIME
+SEND_KEY	ON

@@ -1,0 +1,11 @@
+project: savantenvs/mozc
+target: lru_storage_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lru_storage_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/lru_storage_fuzzer
+    libfuzzer: true
+    timeout: 10

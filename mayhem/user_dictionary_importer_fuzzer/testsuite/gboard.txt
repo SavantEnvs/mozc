@@ -1,0 +1,3 @@
+# Gboard Dictionary version:1
+あいう	愛宇	ja-JP
+かな	仮名	ja-JP

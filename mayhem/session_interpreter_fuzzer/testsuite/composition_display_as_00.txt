@@ -1,0 +1,5 @@
+SET_CONFIG	session_keymap	KOTOERI
+SET_CONFIG	preedit_method	ROMAN
+SEND_KEY	ON
+SET_CONFIG	session_keymap	KOTOERI
+SET_CONFIG	preedit_method	ROMAN

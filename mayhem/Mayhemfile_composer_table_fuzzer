@@ -1,0 +1,11 @@
+project: savantenvs/mozc
+target: composer_table_fuzzer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/composer_table_fuzzer/testsuite
+
+cmds:
+  - cmd: /mayhem/composer_table_fuzzer
+    libfuzzer: true
+    timeout: 10

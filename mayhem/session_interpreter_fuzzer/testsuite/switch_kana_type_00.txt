@@ -1,0 +1,3 @@
+SET_CONFIG	session_keymap	MSIME
+SEND_KEYS	kyouhaiitennkidesu
+SEND_KEY	MUHENKAN
